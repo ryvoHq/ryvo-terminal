@@ -1,14 +1,14 @@
 {
  "format": 1,
- "stand": 1795966200,
- "recherche_schnitt": 1795966200,
+ "stand": 1796009400,
+ "recherche_schnitt": 1796009400,
  "titel": {
-  "de": "Lage-Bericht · Nachmittag 29.11.2026 15:30 UTC",
-  "en": "Market brief · afternoon 29.11.2026 15:30 UTC",
-  "es": "Boletín del mercado · tarde 29.11.2026 15:30 UTC",
-  "fr": "Point de marché · après-midi 29.11.2026 15:30 UTC",
-  "it": "Quadro di mercato · pomeriggio 29.11.2026 15:30 UTC",
-  "tr": "Piyasa raporu · öğleden sonra 29.11.2026 15:30 UTC"
+  "de": "Lage-Bericht · Morgen 30.11.2026 03:30 UTC",
+  "en": "Market brief · morning 30.11.2026 03:30 UTC",
+  "es": "Boletín del mercado · mañana 30.11.2026 03:30 UTC",
+  "fr": "Point de marché · matin 30.11.2026 03:30 UTC",
+  "it": "Quadro di mercato · mattina 30.11.2026 03:30 UTC",
+  "tr": "Piyasa raporu · sabah 30.11.2026 03:30 UTC"
  },
  "abschnitte": [
   {
@@ -17,106 +17,106 @@
     {
      "id": "lage-1",
      "text": {
-      "de": "BTC 59.902 $, 24 h +0,7 %, Woche −1,6 %, 18,4 % unter dem 50-Tage-Mittel.",
-      "en": "BTC at $59,902, +0.7% on the day, −1.6% on the week, 18.4% below its 50-day average.",
-      "es": "BTC en 59.902 $, +0,7 % en 24 h, −1,6 % en la semana, un 18,4 % por debajo de su media de 50 días.",
-      "fr": "BTC à 59 902 $, +0,7 % sur 24 h, −1,6 % sur la semaine, 18,4 % sous sa moyenne 50 jours.",
-      "it": "BTC a 59.902 $, +0,7 % nelle 24 h, −1,6 % sulla settimana, 18,4 % sotto la media a 50 giorni.",
-      "tr": "BTC 59.902 $, 24 saatte %+0,7, haftalık %−1,6, 50 günlük ortalamanın %18,4 altında."
+      "de": "BTC 60.425 $, 24 h +2,0 %, Woche −1,4 %, 17,1 % unter dem 50-Tage-Mittel.",
+      "en": "BTC at $60,425, up 2.0% on the day, down 1.4% on the week, 17.1% below its 50-day average.",
+      "es": "BTC cotiza a 60.425 $, +2,0 % en 24 h, −1,4 % en la semana y un 17,1 % por debajo de su media de 50 días.",
+      "fr": "Le BTC s’échange à 60 425 $, +2,0 % sur 24 h, −1,4 % sur la semaine, soit 17,1 % sous sa moyenne 50 jours.",
+      "it": "BTC a 60.425 $, +2,0 % nelle 24 ore, −1,4 % nella settimana, il 17,1 % sotto la media a 50 giorni.",
+      "tr": "BTC 60.425 $ seviyesinde; 24 saatte %+2,0, haftalık %−1,4, 50 günlük ortalamanın %17,1 altında."
      },
      "quellen": [
       {
        "name": "Hyperliquid",
        "url": "https://app.hyperliquid.xyz/",
-       "zeit": 1795965060,
+       "zeit": 1796008680,
        "genau": true
       }
      ],
-     "zeit": 1795965060,
+     "zeit": 1796008680,
      "schnitt": "vor"
     },
     {
      "id": "lage-2",
      "text": {
-      "de": "ETH 1.657 $, 24 h +0,4 %, Woche −3,5 %, 21,8 % unter dem 50-Tage-Mittel.",
-      "en": "ETH at $1,657, +0.4% on the day, −3.5% on the week, 21.8% below its 50-day average.",
-      "es": "ETH en 1.657 $, +0,4 % en 24 h, −3,5 % en la semana, un 21,8 % por debajo de su media de 50 días.",
-      "fr": "ETH à 1 657 $, +0,4 % sur 24 h, −3,5 % sur la semaine, 21,8 % sous sa moyenne 50 jours.",
-      "it": "ETH a 1.657 $, +0,4 % nelle 24 h, −3,5 % sulla settimana, 21,8 % sotto la media a 50 giorni.",
-      "tr": "ETH 1.657 $, 24 saatte %+0,4, haftalık %−3,5, 50 günlük ortalamanın %21,8 altında."
+      "de": "ETH 1.673 $, 24 h +1,8 %, Woche −3,4 %, 20,4 % unter dem 50-Tage-Mittel.",
+      "en": "ETH at $1,673, up 1.8% on the day, down 3.4% on the week, 20.4% below its 50-day average.",
+      "es": "ETH cotiza a 1.673 $, +1,8 % en 24 h, −3,4 % en la semana y un 20,4 % por debajo de su media de 50 días.",
+      "fr": "L’ETH s’échange à 1 673 $, +1,8 % sur 24 h, −3,4 % sur la semaine, soit 20,4 % sous sa moyenne 50 jours.",
+      "it": "ETH a 1.673 $, +1,8 % nelle 24 ore, −3,4 % nella settimana, il 20,4 % sotto la media a 50 giorni.",
+      "tr": "ETH 1.673 $ seviyesinde; 24 saatte %+1,8, haftalık %−3,4, 50 günlük ortalamanın %20,4 altında."
      },
      "quellen": [
       {
        "name": "Hyperliquid",
        "url": "https://app.hyperliquid.xyz/",
-       "zeit": 1795965060,
+       "zeit": 1796008680,
        "genau": true
       }
      ],
-     "zeit": 1795965060,
+     "zeit": 1796008680,
      "schnitt": "vor"
     },
     {
      "id": "lage-3",
      "text": {
-      "de": "Angst & Gier 11 (extreme Angst), Vortag 10, vor 1 Monat 30.",
-      "en": "Fear & Greed at 11 (extreme fear), 10 the day before, 30 a month ago.",
-      "es": "Fear & Greed en 11 (miedo extremo), 10 el día anterior, 30 hace un mes.",
-      "fr": "Fear & Greed à 11 (peur extrême), 10 la veille, 30 il y a un mois.",
-      "it": "Fear & Greed a 11 (paura estrema), 10 il giorno prima, 30 un mese fa.",
-      "tr": "Korku ve Açgözlülük 11 (aşırı korku), bir gün önce 10, bir ay önce 30."
+      "de": "Angst & Gier 19 (extreme Angst), Vortag 11, vor 1 Monat 30.",
+      "en": "Fear & Greed sits at 19 (extreme fear), after 11 the day before and 30 a month ago.",
+      "es": "El índice de miedo y codicia marca 19 (miedo extremo); ayer estaba en 11 y hace un mes en 30.",
+      "fr": "L’indice peur et avidité est à 19 (peur extrême), contre 11 la veille et 30 il y a un mois.",
+      "it": "L’indice paura e avidità è a 19 (paura estrema), dopo 11 il giorno prima e 30 un mese fa.",
+      "tr": "Korku ve Açgözlülük Endeksi 19’da (aşırı korku); bir gün önce 11, bir ay önce 30’du."
      },
      "quellen": [
       {
        "name": "alternative.me",
        "url": "https://alternative.me/crypto/fear-and-greed-index/",
-       "zeit": 1795965060,
+       "zeit": 1796008680,
        "genau": true
       }
      ],
-     "zeit": 1795965060,
+     "zeit": 1796008680,
      "schnitt": "vor"
     },
     {
      "id": "lage-4",
      "text": {
       "de": "10-jährige US-Rendite 4,94 %, 2-jährige 4,69 %.",
-      "en": "US 10-year yield at 4.94%, 2-year at 4.69%.",
-      "es": "Bono de EE. UU. a 10 años al 4,94 %, a 2 años al 4,69 %.",
-      "fr": "Taux US à 10 ans à 4,94 %, à 2 ans à 4,69 %.",
-      "it": "Rendimento USA a 10 anni al 4,94 %, a 2 anni al 4,69 %.",
+      "en": "The US 10-year yield is at 4.94%, the 2-year at 4.69%.",
+      "es": "El bono de EE. UU. a 10 años rinde un 4,94 % y el de 2 años un 4,69 %.",
+      "fr": "Le taux US à 10 ans est à 4,94 %, celui à 2 ans à 4,69 %.",
+      "it": "Il rendimento USA a 10 anni è al 4,94 %, quello a 2 anni al 4,69 %.",
       "tr": "ABD 10 yıllık tahvil faizi %4,94, 2 yıllık %4,69."
      },
      "quellen": [
       {
        "name": "U.S. Treasury",
        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-       "zeit": 1795965060,
+       "zeit": 1796008680,
        "genau": true
       }
      ],
-     "zeit": 1795965060,
+     "zeit": 1796008680,
      "schnitt": "vor"
     },
     {
      "id": "lage-5",
      "text": {
       "de": "BTC-ETFs am 27.11. −389,0 Mio. $, 5 Handelstage −2,31 Mrd. $.",
-      "en": "Spot BTC ETFs saw −$389.0M on 27 Nov and −$2.31B over 5 sessions.",
-      "es": "Los ETF de BTC al contado registraron −389,0 millones $ el 27 nov. y −2.310 millones $ en 5 sesiones.",
-      "fr": "ETF BTC spot : −389,0 M$ le 27 nov. et −2,31 Md$ sur 5 séances.",
-      "it": "ETF spot su BTC: −389,0 mln $ il 27 nov e −2,31 mld $ in 5 sedute.",
-      "tr": "Spot BTC ETF’lerinde 27 Kas’ta −389,0 milyon $, 5 seansta −2,31 milyar $."
+      "en": "Spot BTC ETFs saw −$389.0M on Nov 27 and −$2.31B over the last 5 sessions.",
+      "es": "Los ETF spot de BTC registraron −389,0 millones $ el 27 nov. y −2.310 millones $ en las últimas 5 sesiones.",
+      "fr": "Les ETF spot BTC ont enregistré −389,0 M$ le 27 nov. et −2,31 Md$ sur les 5 dernières séances.",
+      "it": "Gli ETF spot su BTC hanno registrato −389,0 milioni $ il 27 nov e −2,31 miliardi $ nelle ultime 5 sedute.",
+      "tr": "Spot BTC ETF’lerinde 27 Kas’ta −389,0 milyon $, son 5 seansta −2,31 milyar $ akış oldu."
      },
      "quellen": [
       {
        "name": "The Commoner Bitcoin ETF Tracker by TFTC (CC BY 4.0)",
        "url": "https://tftc.io/bitcoin-etf-flows",
-       "zeit": 1795965060,
+       "zeit": 1796008680,
        "genau": true
       }
      ],
-     "zeit": 1795965060,
+     "zeit": 1796008680,
      "schnitt": "vor"
     }
    ]
@@ -138,11 +138,11 @@
       {
        "name": "BLS · Federal Reserve · BEA · SEC",
        "url": "https://www.bls.gov/schedule/",
-       "zeit": 1795966200,
+       "zeit": 1796009400,
        "genau": false
       }
      ],
-     "zeit": 1795966200,
+     "zeit": 1796009400,
      "schnitt": "vor"
     }
    ]
