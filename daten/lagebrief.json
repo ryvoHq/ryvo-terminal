@@ -1,14 +1,14 @@
 {
  "format": 1,
- "stand": 1796139000,
- "recherche_schnitt": 1796139000,
+ "stand": 1796182200,
+ "recherche_schnitt": 1796182200,
  "titel": {
-  "de": "Lage-Bericht · Nachmittag 01.12.2026 15:30 UTC",
-  "en": "Market brief · afternoon 01.12.2026 15:30 UTC",
-  "es": "Boletín del mercado · tarde 01.12.2026 15:30 UTC",
-  "fr": "Point de marché · après-midi 01.12.2026 15:30 UTC",
-  "it": "Quadro di mercato · pomeriggio 01.12.2026 15:30 UTC",
-  "tr": "Piyasa raporu · öğleden sonra 01.12.2026 15:30 UTC"
+  "de": "Lage-Bericht · Morgen 02.12.2026 03:30 UTC",
+  "en": "Market brief · morning 02.12.2026 03:30 UTC",
+  "es": "Boletín del mercado · mañana 02.12.2026 03:30 UTC",
+  "fr": "Point de marché · matin 02.12.2026 03:30 UTC",
+  "it": "Quadro di mercato · mattina 02.12.2026 03:30 UTC",
+  "tr": "Piyasa raporu · sabah 02.12.2026 03:30 UTC"
  },
  "abschnitte": [
   {
@@ -17,106 +17,169 @@
     {
      "id": "lage-1",
      "text": {
-      "de": "BTC 61.145 $, 24 h +3,5 %, Woche +1,2 %, 15,7 % unter dem 50-Tage-Mittel.",
-      "en": "BTC sits at $61,145, up 3.5% on the day and 1.2% on the week, still 15.7% below its 50-day average.",
-      "es": "BTC cotiza en 61.145 $, +3,5 % en 24 horas y +1,2 % en la semana, todavía un 15,7 % por debajo de su media de 50 días.",
-      "fr": "Le BTC s’échange à 61 145 $, +3,5 % sur 24 heures et +1,2 % sur la semaine, toujours 15,7 % sous sa moyenne 50 jours.",
-      "it": "BTC quota 61.145 $, +3,5% nelle 24 ore e +1,2% sulla settimana, ancora il 15,7% sotto la media a 50 giorni.",
-      "tr": "BTC 61.145 $ seviyesinde; 24 saatte %3,5, haftalık %1,2 artıda, hâlâ 50 günlük ortalamanın %15,7 altında."
+      "de": "BTC 59.736 $, 24 h −0,8 %, 17,0 % unter dem 50-Tage-Mittel.",
+      "en": "BTC at $59,736, −0.8% over 24h, 17.0% below its 50-day average.",
+      "es": "BTC en 59.736 $, −0,8 % en 24 h, un 17,0 % por debajo de su media de 50 días.",
+      "fr": "BTC à 59 736 $, −0,8 % sur 24 h, 17,0 % sous sa moyenne 50 jours.",
+      "it": "BTC a 59.736 $, −0,8% nelle 24 ore, 17,0% sotto la media a 50 giorni.",
+      "tr": "BTC 59.736 $, 24 saatte %0,8 eksi, 50 günlük ortalamanın %17,0 altında."
      },
      "quellen": [
       {
        "name": "Hyperliquid",
        "url": "https://app.hyperliquid.xyz/",
-       "zeit": 1796136900,
+       "zeit": 1796177460,
        "genau": true
       }
      ],
-     "zeit": 1796136900,
+     "zeit": 1796177460,
      "schnitt": "vor"
     },
     {
      "id": "lage-2",
      "text": {
-      "de": "ETH 1.713 $, 24 h +4,5 %, 17,9 % unter dem 50-Tage-Mittel.",
-      "en": "ETH trades at $1,713, up 4.5% over 24 hours and 17.9% below its 50-day average.",
-      "es": "ETH está en 1.713 $, +4,5 % en 24 horas y un 17,9 % por debajo de su media de 50 días.",
-      "fr": "L’ETH est à 1 713 $, +4,5 % sur 24 heures et 17,9 % sous sa moyenne 50 jours.",
-      "it": "ETH è a 1.713 $, +4,5% nelle 24 ore e il 17,9% sotto la media a 50 giorni.",
-      "tr": "ETH 1.713 $’da; 24 saatte %4,5 artıda, 50 günlük ortalamanın %17,9 altında."
+      "de": "ETH 1.660 $, 24 h −1,6 %, 19,8 % unter dem 50-Tage-Mittel.",
+      "en": "ETH at $1,660, −1.6% over 24h, 19.8% below its 50-day average.",
+      "es": "ETH en 1.660 $, −1,6 % en 24 h, un 19,8 % por debajo de su media de 50 días.",
+      "fr": "ETH à 1 660 $, −1,6 % sur 24 h, 19,8 % sous sa moyenne 50 jours.",
+      "it": "ETH a 1.660 $, −1,6% nelle 24 ore, 19,8% sotto la media a 50 giorni.",
+      "tr": "ETH 1.660 $, 24 saatte %1,6 eksi, 50 günlük ortalamanın %19,8 altında."
      },
      "quellen": [
       {
        "name": "Hyperliquid",
        "url": "https://app.hyperliquid.xyz/",
-       "zeit": 1796136900,
+       "zeit": 1796177460,
        "genau": true
       }
      ],
-     "zeit": 1796136900,
+     "zeit": 1796177460,
      "schnitt": "vor"
     },
     {
      "id": "lage-3",
      "text": {
-      "de": "Angst & Gier 12 (extreme Angst), vor einem Monat 34.",
-      "en": "The Fear & Greed Index reads 12 (extreme fear); a month ago it stood at 34.",
-      "es": "El índice Fear & Greed marca 12 (miedo extremo); hace un mes estaba en 34.",
-      "fr": "L’indice Fear & Greed affiche 12 (peur extrême) ; il était à 34 il y a un mois.",
-      "it": "L’indice Fear & Greed segna 12 (paura estrema); un mese fa era a 34.",
-      "tr": "Fear & Greed endeksi 12’de (aşırı korku); bir ay önce 34’teydi."
+      "de": "Angst & Gier 12 (extreme Angst), vor einem Monat 37.",
+      "en": "Fear & Greed at 12 (extreme fear), versus 37 a month ago.",
+      "es": "Fear & Greed en 12 (miedo extremo), frente a 37 hace un mes.",
+      "fr": "Fear & Greed à 12 (peur extrême), contre 37 il y a un mois.",
+      "it": "Fear & Greed a 12 (paura estrema), contro 37 un mese fa.",
+      "tr": "Fear & Greed 12’de (aşırı korku), bir ay önce 37’ydi."
      },
      "quellen": [
       {
        "name": "alternative.me",
        "url": "https://alternative.me/crypto/fear-and-greed-index/",
-       "zeit": 1796136900,
+       "zeit": 1796177460,
        "genau": true
       }
      ],
-     "zeit": 1796136900,
+     "zeit": 1796177460,
      "schnitt": "vor"
     },
     {
      "id": "lage-4",
      "text": {
-      "de": "10-jährige US-Rendite 4,93 %, 2-jährige 4,74 %.",
-      "en": "US 10-year yield at 4.93%, 2-year at 4.74%.",
-      "es": "El bono estadounidense a 10 años rinde un 4,93 % y el de 2 años un 4,74 %.",
-      "fr": "Le taux américain à 10 ans est à 4,93 %, celui à 2 ans à 4,74 %.",
-      "it": "Il rendimento USA a 10 anni è al 4,93%, quello a 2 anni al 4,74%.",
-      "tr": "ABD 10 yıllık getirisi %4,93, 2 yıllık getirisi %4,74."
+      "de": "10-jährige US-Rendite am 30.11. 4,93 %, 2-jährige 4,74 %.",
+      "en": "US 10-year yield at 4.93% on Nov 30, 2-year at 4.74%.",
+      "es": "El bono estadounidense a 10 años cerró el 30 nov. en el 4,93 %, el de 2 años en el 4,74 %.",
+      "fr": "Taux américain à 10 ans à 4,93 % le 30 nov., à 2 ans à 4,74 %.",
+      "it": "Rendimento USA a 10 anni al 4,93% il 30 nov, a 2 anni al 4,74%.",
+      "tr": "ABD 10 yıllık getiri 30 Kas’ta %4,93, 2 yıllık %4,74."
      },
      "quellen": [
       {
        "name": "U.S. Treasury",
        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-       "zeit": 1796136900,
+       "zeit": 1796177460,
        "genau": true
       }
      ],
-     "zeit": 1796136900,
+     "zeit": 1796177460,
      "schnitt": "vor"
     },
     {
      "id": "lage-5",
      "text": {
-      "de": "BTC-ETFs am 30.11. −423,5 Mio. $, 5 Handelstage −2,07 Mrd. $, 5 Tage Abfluss in Folge.",
-      "en": "Spot BTC ETFs saw −$423.5M on Nov 30 and −$2.07B over five sessions, the fifth straight day of outflows.",
-      "es": "Los ETF de BTC al contado registraron −423,5 M$ el 30 de noviembre y −2.070 M$ en cinco sesiones: quinto día seguido de salidas.",
-      "fr": "Les ETF BTC spot ont enregistré −423,5 M$ le 30 novembre et −2,07 Md$ sur cinq séances, cinquième jour de sorties d’affilée.",
-      "it": "Gli ETF spot su BTC hanno segnato −423,5 mln $ il 30 novembre e −2,07 mld $ in cinque sedute, quinto giorno di fila in deflusso.",
-      "tr": "Spot BTC ETF’lerinde 30 Kasım’da −423,5 milyon $, beş seansta −2,07 milyar $ çıkış oldu; üst üste beşinci gün."
+      "de": "BTC-ETFs am 30.11. −423,5 Mio. $, 5 Handelstage −2,07 Mrd. $.",
+      "en": "Spot BTC ETFs saw −$423.5M on Nov 30 and −$2.07B over 5 sessions.",
+      "es": "Los ETF de BTC al contado registraron −423,5 M$ el 30 nov. y −2.070 M$ en 5 sesiones.",
+      "fr": "Les ETF bitcoin spot ont enregistré −423,5 M$ le 30 nov. et −2,07 Md$ sur 5 séances.",
+      "it": "Gli ETF spot su BTC hanno registrato −423,5 mln $ il 30 nov e −2,07 mld $ in 5 sedute.",
+      "tr": "Spot BTC ETF’lerinde 30 Kas’ta −423,5 milyon $, 5 seansta −2,07 milyar $ akış görüldü."
      },
      "quellen": [
       {
        "name": "The Commoner Bitcoin ETF Tracker by TFTC (CC BY 4.0)",
        "url": "https://tftc.io/bitcoin-etf-flows",
-       "zeit": 1796136900,
+       "zeit": 1796177460,
        "genau": true
       }
      ],
-     "zeit": 1796136900,
+     "zeit": 1796177460,
+     "schnitt": "vor"
+    },
+    {
+     "id": "lage-6",
+     "text": {
+      "de": "S&P 500 +0,83 % auf 7.405,51, Nasdaq +1,33 % auf 24.804,09, Dow +0,25 %.",
+      "en": "S&P 500 +0.83% to 7,405.51, Nasdaq +1.33% to 24,804.09, Dow +0.25%.",
+      "es": "S&P 500 +0,83 % hasta 7.405,51, Nasdaq +1,33 % hasta 24.804,09, Dow +0,25 %.",
+      "fr": "S&P 500 +0,83 % à 7 405,51, Nasdaq +1,33 % à 24 804,09, Dow +0,25 %.",
+      "it": "S&P 500 +0,83% a 7.405,51, Nasdaq +1,33% a 24.804,09, Dow +0,25%.",
+      "tr": "S&P 500 %0,83 artıyla 7.405,51, Nasdaq %1,33 artıyla 24.804,09, Dow %0,25 artı."
+     },
+     "quellen": [
+      {
+       "name": "Reuters",
+       "url": "https://virginiabusiness.com/nasdaq-sp500-nvidia-ai-stocks-recover-us-market/",
+       "zeit": 1796159820,
+       "genau": true
+      }
+     ],
+     "zeit": 1796159820,
+     "schnitt": "vor"
+    },
+    {
+     "id": "lage-7",
+     "text": {
+      "de": "KI-Werte um Nvidia erholen sich weiter.",
+      "en": "AI names around Nvidia kept recovering.",
+      "es": "Los valores de IA en torno a Nvidia siguieron recuperándose.",
+      "fr": "Les valeurs IA autour de Nvidia ont poursuivi leur redressement.",
+      "it": "I titoli IA legati a Nvidia hanno continuato a recuperare.",
+      "tr": "Nvidia çevresindeki yapay zekâ hisseleri toparlanmayı sürdürdü."
+     },
+     "quellen": [
+      {
+       "name": "Reuters",
+       "url": "https://virginiabusiness.com/nasdaq-sp500-nvidia-ai-stocks-recover-us-market/",
+       "zeit": 1796159820,
+       "genau": true
+      }
+     ],
+     "zeit": 1796159820,
+     "schnitt": "vor"
+    },
+    {
+     "id": "lage-8",
+     "text": {
+      "de": "Warren Buffett ist mit 96 gestorben.",
+      "en": "Warren Buffett has died at 96.",
+      "es": "Warren Buffett ha muerto a los 96 años.",
+      "fr": "Warren Buffett est mort à 96 ans.",
+      "it": "Warren Buffett è morto a 96 anni.",
+      "tr": "Warren Buffett 96 yaşında hayatını kaybetti."
+     },
+     "quellen": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+       "zeit": 1796083200,
+       "genau": false
+      }
+     ],
+     "zeit": 1796083200,
      "schnitt": "vor"
     }
    ]
